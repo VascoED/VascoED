@@ -1,60 +1,83 @@
-Sobre mim
+About Me
 bash
-root@sandbox:~$ ./explore.py --target malware --os linux
+root@sandbox:~$ ./explore.py --target linux --mode research
 
-[+] Status: Explorando sistemas e amostras
-[+] Ambiente: Linux / Virtual Machine
-[+] Interesse: Cybersecurity & Malware Analysis
-[+] Linguagem principal: Python
+[+] Status: Active
+[+] Focus: Cybersecurity & Security Research
+[+] Primary Language: Python
+[+] Environment: Linux / Virtual Machines
+[+] Interests: OSINT | Network Recon | Malware Analysis
 
 
-Sou um curioso por tecnologia, interessado em entender como funcionam os malwares, sistemas Linux e a comunicação entre máquinas.
+Sou um entusiasta de tecnologia e cybersecurity, interessado em explorar sistemas, redes, vulnerabilidades e comportamento de softwares.
 
-Gosto de explorar, testar e estudar o comportamento de códigos e arquivos suspeitos em ambientes isolados, sempre com foco em aprendizado e análise técnica.
+Tenho maior interesse em reconhecimento de redes, OSINT, análise de segurança e desenvolvimento de ferramentas próprias para automatizar tarefas e facilitar investigações técnicas.
 
-Linguagens de Programação
+Programming Languages
 
-Tecnologias que utilizo para desenvolver scripts, automatizar tarefas e explorar diferentes conceitos de programação.
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,c,bash" height="45" alt="Python, C e Bash" />
-</p>
-
-Sistemas Operacionais
-
-Ambientes utilizados para explorar o funcionamento interno dos sistemas e realizar testes em máquinas virtuais.
+Linguagens utilizadas no desenvolvimento de scripts, automações e ferramentas próprias.
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=linux,kali" height="45" alt="Linux e Kali Linux" />
+<img src="https://skillicons.dev/icons?i=python,bash,c" height="42" alt="Python, Bash e C"/>
 </p>
 
-Ferramentas
+Operating Systems
 
-Ferramentas utilizadas para análise, inspeção e exploração de sistemas e redes.
+Sistemas Linux com os quais tenho experiência e que utilizo em ambientes de estudo e experimentação.
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=git" height="45" alt="Git" />
-<img src="https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white" height="30" alt="Wireshark" />
+<img src="https://skillicons.dev/icons?i=linux,fedora,ubuntu" height="42" alt="Linux, Fedora e Ubuntu"/>
 </p>
 
-Áreas de Estudo
-Malware Analysis: Estudo do comportamento de backdoors, stealers e droppers.
-Network Analysis: Inspeção de tráfego, protocolos e comunicação entre sistemas.
-Linux Internals: Processos, permissões, arquivos e funcionamento interno do Linux.
-Sandbox Research: Análise de arquivos suspeitos em ambientes virtuais isolados.
-System Automation: Scripts, automação e ferramentas desenvolvidas em Python.
-Objetivos
-Compreender o funcionamento de ameaças digitais.
-Estudar a arquitetura e os mecanismos internos do Linux.
-Aprimorar conhecimentos em Python e C.
-Explorar protocolos e tráfego de rede.
-Desenvolver habilidades de análise técnica e engenharia reversa.
+Experiência com:
+
+Fedora Server
+Ubuntu
+Kali Linux
+Linux Server Environments
+Security Tools
+
+Ferramentas utilizadas em reconhecimento, pesquisa de vulnerabilidades e análise de segurança.
+
+<p align="left">
+<img src="https://img.shields.io/badge/Nmap-4A90A4?style=flat&logo=target&logoColor=white" height="27" alt="Nmap"/>
+<img src="https://img.shields.io/badge/Exploit--DB-333333?style=flat&logo=hackthebox&logoColor=white" height="27" alt="Exploit Database"/>
+<img src="https://img.shields.io/badge/OSINT-444444?style=flat&logo=search&logoColor=white" height="27" alt="OSINT"/>
+</p>
+
+Nmap
+Exploit Database (Exploit-DB)
+OSINT Tools
+Network Reconnaissance
+Security Research
+Custom Development
+
+Desenvolvimento de ferramentas próprias para automatização, reconhecimento e análise técnica.
+
+Python Scripts
+Custom Security Tools
+Task Automation
+Data Collection & Processing
+Network Analysis Utilities
+Areas of Interest
+Network Reconnaissance: Descoberta e análise de serviços e infraestruturas de rede.
+OSINT: Recolha e correlação de informações disponíveis publicamente.
+Vulnerability Research: Pesquisa e estudo de vulnerabilidades através de fontes públicas.
+Linux Administration: Administração, configuração e exploração de sistemas Linux.
+Malware Analysis: Estudo do comportamento de softwares maliciosos em ambientes isolados.
+Tool Development: Criação de ferramentas próprias em Python para pesquisa e automação.
+Current Focus
+Aprofundar conhecimentos em Linux Server.
+Desenvolver ferramentas próprias em Python.
+Explorar técnicas de OSINT e reconhecimento.
+Estudar vulnerabilidades e documentação técnica.
+Melhorar conhecimentos em redes e segurança informática.
 bash
-root@sandbox:~$ echo "Learning never stops."
+root@sandbox:~$ echo "Research. Learn. Build. Repeat."
 
-Learning never stops.
+Research. Learn. Build. Repeat.
 
 
 <p align="center">
-<sub>Studying | Exploring | Analyzing | Improving</sub>
+<sub>Cybersecurity Research | Linux | Python | OSINT</sub>
 </p>
