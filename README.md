@@ -1,37 +1,51 @@
-```text
-┌──────────────────────────────────────────────────────────────────────┐
-│  root@sandbox:~\$ ./explore.py --target malware --os linux            │
-│  [+] Status: Curioso explorando sistemas e amostras em ambiente VM   │
-└──────────────────────────────────────────────────────────────────────┘
-```
+👨‍💻 Sobre mim
+bash
+root@sandbox:~$ ./explore.py --target malware --os linux
 
-### Sobre o que faço por aqui
+[+] Status: Explorando sistemas e amostras
+[+] Ambiente: Linux / Virtual Machine
+[+] Interesse: Cybersecurity & Malware Analysis
+[+] Linguagem principal: Python
 
-Sou apenas um curioso explorando o funcionamento de malwares e sistemas Linux por baixo dos panos. Nada muito profissional por aqui — apenas estudando, testando em ambiente isolado e aprendendo na prática como o código se comporta na máquina e na rede.
 
-* **Linguagem principal:** Python. É a minha ferramenta favorita para criar scripts, automatizar análises, inspecionar pacotes e testar ideias rapidamente, além de saber me virar com o básico de outras linguagens quando necessário.
-* **O que costumo analisar:** Backdoors, stealers, droppers e o comportamento geral de arquivos suspeitos.
-* **Curiosidade em Linux:** Explorando o terminal, permissões, processos, funcionamento interno do sistema e ferramentas de linha de comando.
-* **Foco dos testes:** Entender como essas ameaças operam, criam persistência no sistema e se comunicam pela rede — sempre por aprendizado e em máquina virtual.
+Sou um curioso por tecnologia, interessado em entender como funcionam os malwares, sistemas Linux e a comunicação entre máquinas.
 
----
+Gosto de explorar, testar e estudar o comportamento de códigos e arquivos suspeitos em ambientes isolados, sempre com foco em aprendizado e análise técnica.
 
-### Linguagens, Linux e Redes
+Linguagens de Programação
 
-![Ícones](https://skillicons.dev)
+Tecnologias que utilizo para desenvolver scripts, automatizar tarefas e explorar diferentes conceitos de programação.
 
-![Python](https://shields.io)
-![Linux](https://shields.io)
-![Kali Linux](https://shields.io)
-![Bash](https://shields.io)
-![Wireshark](https://shields.io)
-![C](https://shields.io)
+!Python !C !Bash
 
----
+Sistemas Operacionais
 
-### Áreas de Exploração
+Ambientes que utilizo para explorar o funcionamento interno dos sistemas e realizar testes em máquinas virtuais.
 
-![Malware Analysis](https://shields.io)
-![Network Traffic](https://shields.io)
-![Linux Internals](https://shields.io)
-![Sandbox Research](https://shields.io)
+! Linux ! Kali Linux ! Fedora Server ! Ubunto
+
+Ferramentas
+
+Ferramentas utilizadas para análise, inspeção e exploração de sistemas e redes.
+
+!Wireshark !Git !Terminal
+
+Áreas de Estudo
+Malware Analysis: Estudo do comportamento de backdoors, stealers e droppers.
+Network Analysis: Inspeção de tráfego, protocolos e comunicação entre sistemas.
+Linux Internals: Processos, permissões, arquivos e funcionamento interno do Linux.
+Sandbox Research: Análise de arquivos suspeitos em ambientes virtuais isolados.
+System Automation: Scripts, automação e ferramentas desenvolvidas em Python.
+
+Objetivos
+Compreender o funcionamento de ameaças digitais.
+Estudar a arquitetura e os mecanismos internos do Linux.
+Aprimorar conhecimentos em Python e C.
+Explorar protocolos e tráfego de rede.
+Desenvolver habilidades de análise técnica e engenharia reversa.
+bash
+root@sandbox:~$ echo "Learning never stops."
+Learning never stops.
+
+
+Studying • Exploring • Analyzing • Improving
