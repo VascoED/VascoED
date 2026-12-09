@@ -1,12 +1,9 @@
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Banner" />
-</div>
-
-<div align="center">
-  <img src="https://demolab.com." alt="Texto animado" />
-</div>
-
----
+```text
+┌──────────────────────────────────────────────────────────────────────┐
+│  root@sandbox:~\$ ./explore.py --target malware --os linux            │
+│  [+] Status: Curioso explorando sistemas e amostras em ambiente VM   │
+└──────────────────────────────────────────────────────────────────────┘
+```
 
 ### Sobre o que faço por aqui
 
@@ -21,29 +18,20 @@ Sou apenas um curioso explorando o funcionamento de malwares e sistemas Linux po
 
 ### Linguagens, Linux e Redes
 
-<div align="left">
-  <img src="https://shields.io" alt="Python" />
-  <img src="https://shields.io" alt="Linux" />
-  <img src="https://shields.io" alt="Kali Linux" />
-  <img src="https://shields.io" alt="Bash" />
-  <img src="https://shields.io" alt="Wireshark" />
-  <img src="https://shields.io" alt="C" />
-  <img src="https://shields.io" alt="VirtualBox" />
-</div>
+![Ícones](https://skillicons.dev)
+
+![Python](https://shields.io)
+![Linux](https://shields.io)
+![Kali Linux](https://shields.io)
+![Bash](https://shields.io)
+![Wireshark](https://shields.io)
+![C](https://shields.io)
 
 ---
 
 ### Áreas de Exploração
 
-<div align="left">
-  <img src="https://shields.io" alt="Malware Analysis" />
-  <img src="https://shields.io" alt="Linux Internals" />
-  <img src="https://shields.io" alt="Network Traffic" />
-  <img src="https://shields.io" alt="Python Scripting" />
-</div>
-
----
-
-<div align="center">
-  <img src="https://vercel.app" width="100%" alt="Rodapé" />
-</div>
+![Malware Analysis](https://shields.io)
+![Network Traffic](https://shields.io)
+![Linux Internals](https://shields.io)
+![Sandbox Research](https://shields.io)
