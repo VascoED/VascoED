@@ -3,14 +3,10 @@
 </div>
 
 <div align="center">
-  <a href="https://git.io/typing-svg">
-    <img src="https://demolab.com" alt="Typing SVG" />
-  </a>
+  <img src="https://demolab.com" alt="Texto animado" />
 </div>
 
 ---
-
-<img align="right" width="320" src="https://unsplash.com" alt="Codigo e Seguranca" />
 
 ### Sobre o que faço por aqui
 
@@ -20,15 +16,14 @@ Sou apenas um curioso explorando o funcionamento de malwares por baixo dos panos
 * **O que costumo analisar:** Backdoors, stealers, droppers e o comportamento geral de arquivos suspeitos.
 * **Foco dos testes:** Entender como essas ameaças operam, criam persistência no sistema e se comunicam pela rede — sempre por aprendizado e em máquina virtual.
 
-<br clear="right"/>
-
 ---
 
-### Linguagens, Redes & Ambiente
+### Linguagens, Redes e Ambiente
 
 <div align="left">
   <img src="https://shields.io" alt="Python" />
   <img src="https://shields.io" alt="Wireshark" />
+  <img src="https://shields.io" alt="Kali Linux" />
   <img src="https://shields.io" alt="Linux" />
   <img src="https://shields.io" alt="Bash" />
   <img src="https://shields.io" alt="C" />
@@ -37,6 +32,17 @@ Sou apenas um curioso explorando o funcionamento de malwares por baixo dos panos
 
 ---
 
+### Áreas de Exploração
+
+<div align="left">
+  <img src="https://shields.io" alt="Malware Analysis" />
+  <img src="https://shields.io" alt="Network Traffic" />
+  <img src="https://shields.io" alt="Reverse Engineering" />
+  <img src="https://shields.io" alt="Python Scripting" />
+</div>
+
+---
+
 <div align="center">
-  <img src="https://vercel.app" width="100%" alt="Rodape" />
+  <img src="https://vercel.app" width="100%" alt="Rodapé" />
 </div>
