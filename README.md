@@ -43,9 +43,9 @@ Ferramentas utilizadas em reconhecimento, pesquisa de vulnerabilidades e anális
 <img src="https://img.shields.io/badge/Nmap-4A90A4?style=flat&logo=target&logoColor=white" height="27" alt="Nmap"/>
 <img src="https://img.shields.io/badge/Exploit--DB-333333?style=flat&logo=hackthebox&logoColor=white" height="27" alt="Exploit Database"/>
 <img src="https://img.shields.io/badge/OSINT-444444?style=flat&logo=search&logoColor=white" height="27" alt="OSINT"/>
-<img src="https://img.shields.io/badge/OSINT-444444?style=flat&logo=search&logoColor=white" height="27" alt="wpscan"/>
-<img src="https://img.shields.io/badge/OSINT-444444?style=flat&logo=search&logoColor=white" height="27" alt="Ghidra"/>
-<img src="https://img.shields.io/badge/OSINT-444444?style=flat&logo=search&logoColor=white" height="27" alt="Python-automations"/>
+<img src="https://img.shields.io/badge/wpscan-444444?style=flat&logo=search&logoColor=white" height="27" alt="wpscan"/>
+<img src="https://img.shields.io/badge/Ghidra-444444?style=flat&logo=search&logoColor=white" height="27" alt="Ghidra"/>
+<img src="https://img.shields.io/badge/python-444444?style=flat&logo=search&logoColor=white" height="27" alt="Python-automations"/>
 </p>
 
 Nmap
