@@ -29,7 +29,7 @@ root@sandbox:~$ ./explore.py --target linux --mode research
 **🔭 Foco atual:** Linux Server, redes e segurança informática
 **🌱 A estudar:** vulnerabilidades, documentação técnica e técnicas de OSINT
 **🛠️ A construir:** ferramentas em Python para recolha e análise de dados
-**📫 Contacto:** [rodrigoggomes0407@gmail.com](mailto:rodrigoggomes0407@gmail.com) · [LinkedIn](https://www.linkedin.com/in/rodrigo-gomes-7298b5329)
+**📫 Contacto:** [GitHub – VascoED](https://github.com/VascoED)
 
 ---
 
@@ -38,7 +38,7 @@ root@sandbox:~$ ./explore.py --target linux --mode research
 **Linguagens**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,bash,c&perline=8" alt="Python, Bash e C" />
+  <img src="https://skillicons.dev/icons?i=python,bash,c,rust,ts&perline=8" alt="Python, Bash, C, Rust e TypeScript" />
 </p>
 
 **Sistemas operativos**
@@ -132,7 +132,11 @@ Estudo o comportamento, a estrutura e as técnicas de deteção de diferentes fa
 
 | Projeto | O que faz | Stack |
 |---|---|---|
-| [**website-route-scaner**](https://github.com/xenoura/website-route-scaner) | Descobre as páginas acessíveis de um site, com proteção contra SSRF e validação de redirecionamentos | Node.js |
+| [**AutoMissions**](https://github.com/VascoED/AutoMissions) | Nova versão do AutoMissions, desta vez como plugin para Vencord e BetterCord | TypeScript |
+| [**PaperPC**](https://github.com/VascoED/PaperPC) | Projeto para personalizar o Windows | Rust |
+| [**CommandHelper**](https://github.com/VascoED/CommandHelper) | Ferramenta de apoio ao uso de comandos | Python |
+| [**CommandHelperTeste**](https://github.com/VascoED/CommandHelperTeste) | Versão de testes do CommandHelper, para ajuda no uso de comandos | Python |
+| [**ghirust**](https://github.com/VascoED/ghirust) | Projeto pessoal em Rust | Rust |
 
 > Mais ferramentas de automação, recolha de dados e análise de rede a caminho. 🛠️
 
