@@ -152,12 +152,12 @@ Estudo o comportamento, a estrutura e as técnicas de deteção de diferentes fa
 ## 📊 GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=xenoura&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estatísticas" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=xenoura&layout=compact&theme=radical&hide_border=true" alt="Linguagens mais usadas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=VascoED&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Estatísticas" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VascoED&layout=compact&theme=radical&hide_border=true" alt="Linguagens mais usadas" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=xenoura&theme=radical&hide_border=true" alt="Sequência de contribuições" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=VascoED&theme=radical&hide_border=true" alt="Sequência de contribuições" />
 </p>
 
 ---
@@ -173,7 +173,7 @@ Research. Learn. Build. Repeat.
 
 <br/><br/>
 
-<img src="https://komarev.com/ghpvc/?username=xenoura&label=Visitas+ao+perfil&color=16a34a&style=flat-square" alt="Visitas" />
+<img src="https://komarev.com/ghpvc/?username=VascoED&label=Visitas+ao+perfil&color=16a34a&style=flat-square" alt="Visitas" />
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:16a34a&height=100&section=footer" />
 
