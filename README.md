@@ -1,15 +1,22 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:16a34a&height=230&section=header&text=PyTao&fontSize=68&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technology%20%C2%B7%20Programming%20%C2%B7%20Cybersecurity&descAlignY=60&descAlign=50" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:064e3b,100:16a34a&height=240&section=header&text=PyTao&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Technology%20%C2%B7%20Software%20Development%20%C2%B7%20Cybersecurity&descAlignY=60&descAlign=50" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1200&color=4ADE80&center=true&vCenter=true&width=800&lines=Research.+Learn.+Build.+Repeat.;A+student+with+a+lot+of+ideas.;Exploring+technology+and+building+personal+projects.;Always+learning.+Always+experimenting." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1500&color=4ADE80&center=true&vCenter=true&width=850&lines=Research.+Learn.+Build.+Repeat.;A+student+with+a+lot+of+ideas.;Exploring+technology+and+building+personal+projects.;Learning+by+experimenting+and+creating." alt="Typing SVG" />
 
 <br/><br/>
 
-[![GitHub](https://img.shields.io/badge/GitHub-VascoED-16a34a?style=for-the-badge&logo=github&logoColor=white)](https://github.com/VascoED)
-[![Profile Views](https://komarev.com/ghpvc/?username=VascoED&label=PROFILE+VIEWS&color=16a34a&style=for-the-badge)](https://github.com/VascoED)
+<a href="https://github.com/VascoED">
+<img src="https://img.shields.io/badge/GitHub-VascoED-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Profile" />
+</a>
+
+<a href="https://github.com/VascoED?tab=repositories">
+<img src="https://img.shields.io/badge/Repositories-Explore-0f172a?style=for-the-badge&logo=github&logoColor=4ADE80" alt="Repositories" />
+</a>
+
+<img src="https://komarev.com/ghpvc/?username=VascoED&label=PROFILE+VIEWS&color=16a34a&style=for-the-badge" alt="Profile Views" />
 
 </div>
 
@@ -17,51 +24,52 @@
 
 ## About Me
 
-I'm a student passionate about technology, programming and cybersecurity.
+I'm a student with a strong interest in technology, programming and cybersecurity.
 
-I'm naturally curious, always coming up with new ideas and looking for ways to turn them into something real. I enjoy exploring how things work, experimenting with different technologies, solving problems and building personal projects.
+I'm naturally curious, full of ideas and always looking for something new to explore or build. I enjoy understanding how things work, experimenting with different technologies, solving problems and turning concepts into functional projects.
 
-Most of my time is spent learning, programming, exploring Linux environments, experimenting with networks and discovering new tools.
+My interests go beyond programming. I regularly explore Linux environments, experiment with networking, learn about operating systems, investigate security tools and automate everyday tasks.
 
-I already have practical knowledge of several technologies and tools that I use in my daily activities and personal projects, while continuously learning and improving.
+I have practical experience working with different programming languages, development tools and operating systems through personal projects and experimentation.
 
-I don't consider myself an expert. I'm still learning, making mistakes, experimenting and discovering new things every day.
+I'm still learning and developing my skills, but I enjoy taking ideas further, experimenting with solutions and understanding the technology behind them.
 
-For me, technology is about curiosity, creativity and the freedom to build almost anything.
+I believe the best way to learn is to build something, understand how it works, make mistakes and improve it.
 
 ```bash
 root@pytao:~$ whoami
 
-Name:       PyTao
-Role:       Student
-Interests:  Technology | Programming | Cybersecurity
-Languages:  Python | Rust | C | TypeScript | Bash
-Environment: Linux | Virtual Machines
-Mindset:    Curious, Creative & Always Learning
+Name:        PyTao
+Occupation:  Student
+Interests:   Technology, Programming & Cybersecurity
+Languages:   Python, Rust, C, TypeScript, Bash
+Environment: Linux, Windows & Virtual Machines
+Approach:    Learn, Experiment, Develop & Improve
 
 root@pytao:~$ _
 ```
 
-## What I Do
+## Areas of Interest & Daily Activities
 
-Things I regularly explore, practice and work with:
+These are some of the areas I regularly work with, explore or study.
 
 | Area | Activities |
 |:---|:---|
-| Linux | Using Linux environments, managing systems, configuring services and working with terminal commands. |
-| Programming | Writing Python scripts, experimenting with Rust, C and TypeScript, and developing personal projects. |
-| Networking | Exploring network configurations, analyzing traffic and understanding network services. |
+| Software Development | Creating personal projects, experimenting with programming languages and developing practical tools. |
+| Python | Writing scripts, automating tasks, processing information and developing utilities. |
+| Linux | Using Linux distributions, managing environments, configuring services and working with the terminal. |
+| Networking | Exploring network configurations, services, protocols and traffic analysis. |
 | OSINT | Researching publicly available information and experimenting with information-gathering tools. |
-| Cybersecurity | Exploring security tools, studying vulnerabilities and understanding security concepts. |
-| Malware Analysis | Studying malware behavior, examining samples and exploring detection techniques in isolated environments. |
-| Automation | Creating scripts to simplify repetitive tasks and automate workflows. |
-| Virtualization | Working with virtual machines and maintaining isolated environments for experimentation. |
-| Troubleshooting | Investigating errors, testing solutions and understanding how systems work. |
-| Research | Reading documentation, exploring new technologies and experimenting with new ideas. |
+| Cybersecurity | Exploring security tools, understanding vulnerabilities and studying security concepts. |
+| Malware Analysis | Learning about malware behavior, static analysis, dynamic analysis and detection. |
+| Reverse Engineering | Exploring executable formats, binary structures and software internals. |
+| Automation | Developing scripts to simplify repetitive tasks and improve workflows. |
+| Virtualization | Creating and managing virtual machines for experimentation and isolated environments. |
+| Troubleshooting | Investigating problems, testing solutions and understanding system behavior. |
 
 ---
 
-## Technologies & Languages
+## Technologies & Development
 
 ### Programming Languages
 
@@ -72,22 +80,26 @@ Things I regularly explore, practice and work with:
 ### Operating Systems
 
 <p>
-<img src="https://skillicons.dev/icons?i=linux,fedora,ubuntu,kali&theme=dark" alt="Linux, Fedora, Ubuntu and Kali Linux" />
+<img src="https://skillicons.dev/icons?i=linux,fedora,ubuntu,kali,windows&theme=dark" alt="Linux, Fedora, Ubuntu, Kali Linux and Windows" />
 </p>
 
-### Development & Infrastructure
+### Development Tools & Infrastructure
 
 <p>
-<img src="https://skillicons.dev/icons?i=git,docker,vscode,github,virtualbox&theme=dark" alt="Git, Docker, VS Code, GitHub and VirtualBox" />
+<img src="https://skillicons.dev/icons?i=git,github,docker,vscode,visualstudio&theme=dark" alt="Git, GitHub, Docker, Visual Studio Code and Visual Studio" />
 </p>
 
-I regularly work with Linux environments, including Fedora Server, Ubuntu and Kali Linux, using virtual machines for experimentation and learning.
+I regularly experiment with Fedora Server, Ubuntu, Kali Linux and Windows environments.
+
+I also use virtual machines to test configurations, explore operating systems and maintain separate environments for experimentation.
 
 ---
 
-## Security Tools & Technologies
+## Cybersecurity & Technical Exploration
 
-Tools and technologies I explore as part of my cybersecurity learning and personal experiments.
+Cybersecurity is one of my main interests, particularly understanding how systems, networks and applications work from a security perspective.
+
+I'm interested in exploring different tools, learning their functionality and understanding how they can be used for security research and analysis.
 
 ### Network Reconnaissance & OSINT
 
@@ -99,7 +111,7 @@ Tools and technologies I explore as part of my cybersecurity learning and person
 <img src="https://img.shields.io/badge/Gobuster-0f172a?style=for-the-badge&logo=go&logoColor=4ADE80" alt="Gobuster" />
 </p>
 
-### Vulnerability Research & Web Security
+### Web Security & Vulnerability Research
 
 <p>
 <img src="https://img.shields.io/badge/Burp_Suite-0f172a?style=for-the-badge&logo=portswigger&logoColor=4ADE80" alt="Burp Suite" />
@@ -134,81 +146,131 @@ Tools and technologies I explore as part of my cybersecurity learning and person
 
 ## Malware Analysis & Research
 
-One of my interests is understanding how malicious software works, how it interacts with operating systems and networks, and how its behavior can be identified and analyzed.
+One of my interests is understanding malicious software, its architecture, execution behavior and interaction with operating systems and networks.
 
-My experiments focus on analysis, detection and understanding malware behavior, using isolated virtual machines and controlled environments.
+I'm particularly interested in how different malware families operate, how their behavior can be investigated and how suspicious activity can be identified.
 
-| Category | Research Interests |
+My learning and experimentation focus on isolated virtual machines and controlled environments, with an emphasis on analysis and detection.
+
+| Category | Topics of Interest |
 |:---|:---|
 | Stealers | Credential theft, browser data collection and exfiltration indicators. |
 | Backdoors | Persistence mechanisms and hidden remote access. |
 | RATs | Remote access architecture, C2 communication and traffic analysis. |
 | Trojans | Execution behavior, delivery methods and malicious functionality. |
-| Ransomware | File encryption patterns and early detection mechanisms. |
+| Ransomware | File encryption behavior and detection mechanisms. |
 | Keyloggers | Input capture mechanisms and detection techniques. |
 | Botnets | C2 architecture, communication protocols and traffic patterns. |
 | Loaders / Droppers | Infection chains, multi-stage payloads and obfuscation. |
 | Rootkits | Process and file concealment, memory analysis and detection. |
 | Worms | Network propagation and replication mechanisms. |
 
-### Analysis Methodology
+### Analysis Workflow
 
 ```text
 01. STATIC ANALYSIS
-    ├── Strings & Metadata
+    ├── Strings and Metadata
     ├── File Headers
     └── Disassembly
 
 02. DYNAMIC ANALYSIS
-    ├── Sandbox Execution
+    ├── Controlled Execution
     ├── Process Monitoring
     └── Behavioral Analysis
 
 03. MEMORY & NETWORK ANALYSIS
     ├── Memory Inspection
     ├── Traffic Analysis
-    └── C2 Indicators
+    └── Indicator Collection
 
 04. DETECTION & DOCUMENTATION
     ├── IOC Extraction
     ├── YARA Rules
-    └── Technical Reports
+    └── Technical Documentation
 ```
 
 ---
 
 ## Personal Projects
 
-Some of the projects I've developed, experimented with or am currently working on.
+I enjoy developing personal projects, experimenting with different technologies and finding practical solutions to ideas that come to mind.
 
-| Project | Description | Language |
-|:---|:---|:---:|
-| [AutoMissions](https://github.com/VascoED/AutoMissions) | New version of AutoMissions, developed as a plugin for Vencord and BetterCord. | TypeScript |
-| [PaperPC](https://github.com/VascoED/PaperPC) | Personal project focused on Windows customization. | Rust |
-| [CommandHelper](https://github.com/VascoED/CommandHelper) | A tool designed to assist with command usage. | Python |
-| [CommandHelperTeste](https://github.com/VascoED/CommandHelperTeste) | Experimental version of CommandHelper. | Python |
-| [ghirust](https://github.com/VascoED/ghirust) | Personal project developed in Rust. | Rust |
+Here are some of the projects available on my GitHub.
 
-I enjoy creating things, experimenting with ideas and learning through the development process.
+### AutoMissions
 
-More projects and experiments coming soon.
+<a href="https://github.com/VascoED/AutoMissions">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="View AutoMissions" />
+</a>
+
+A project focused on Discord Quest automation, with a plugin implementation for Vencord and BetterCord.
+
+The repository includes modular source code, installation scripts, documentation and support for different execution environments.
+
+**Technology:** TypeScript
+
+### PaperPC
+
+<a href="https://github.com/Sandbox-Duo/PaperPC">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="View PaperPC" />
+</a>
+
+An open-source project focused on building a modular Windows customization application.
+
+The project explores Rust development, modular architecture, configuration management, plugins and graphical rendering.
+
+**Technology:** Rust
+
+### CommandHelper
+
+<a href="https://github.com/VascoED/CommandHelper">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="View CommandHelper" />
+</a>
+
+A command-line reference tool designed to make it easier to understand and use terminal commands.
+
+It provides explanations, usage information and examples for thousands of commands across different operating systems and tools.
+
+**Technology:** Python
+
+### CommandHelperTeste
+
+<a href="https://github.com/VascoED/CommandHelperTeste">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="View CommandHelperTeste" />
+</a>
+
+An experimental version of CommandHelper, created to explore command assistance functionality and test ideas before further development.
+
+**Technology:** Python
+
+### GHIRUST
+
+<a href="https://github.com/VascoED/ghirust">
+<img src="https://img.shields.io/badge/VIEW_PROJECT-16a34a?style=for-the-badge&logo=github&logoColor=white" alt="View GHIRUST" />
+</a>
+
+An independent binary reverse engineering project written in Rust.
+
+It explores executable formats, x86/x86-64 analysis, function recovery, cross-references, strings, control-flow graphs and heuristic pseudocode reconstruction.
+
+**Technology:** Rust
 
 ---
 
-## Learning Goals
+## Current Learning Goals
 
-Things I want to explore, understand and improve over time.
+I'm always looking for new things to learn and new ideas to explore.
 
 - [x] Build a Linux laboratory for experimentation.
-- [ ] Improve my Linux Server administration skills.
-- [ ] Develop more personal Python tools.
-- [ ] Explore OSINT and network reconnaissance.
-- [ ] Improve my understanding of networking.
+- [ ] Improve Linux Server administration skills.
+- [ ] Develop more personal Python utilities.
+- [ ] Explore network reconnaissance and OSINT.
+- [ ] Improve networking fundamentals.
 - [ ] Learn more about cybersecurity and vulnerability research.
-- [ ] Experiment with reverse engineering.
-- [ ] Write malware analysis reports.
-- [ ] Develop custom YARA detection rules.
-- [ ] Build more projects using Rust and TypeScript.
+- [ ] Explore reverse engineering and binary analysis.
+- [ ] Improve Rust and TypeScript development skills.
+- [ ] Experiment with malware analysis and detection.
+- [ ] Build more useful tools based on personal ideas.
 
 ---
 
@@ -216,13 +278,17 @@ Things I want to explore, understand and improve over time.
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=VascoED&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=16a34a&text_color=cbd5e1&bg_color=020617" alt="GitHub Statistics" />
+<img height="175" src="https://github-readme-stats.vercel.app/api?username=VascoED&show_icons=true&theme=transparent&hide_border=true&title_color=4ADE80&icon_color=16a34a&text_color=cbd5e1&bg_color=020617" alt="GitHub Statistics" />
 
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VascoED&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=cbd5e1&bg_color=020617" alt="Most Used Languages" />
+<img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=VascoED&layout=compact&theme=transparent&hide_border=true&title_color=4ADE80&text_color=cbd5e1&bg_color=020617" alt="Most Used Languages" />
 
-<br/>
+<br/><br/>
 
 <img src="https://github-readme-streak-stats.herokuapp.com/?user=VascoED&theme=transparent&hide_border=true&ring=16a34a&fire=4ADE80&currStreakLabel=4ADE80&background=020617&sideLabels=4ADE80&dates=94a3b8" alt="GitHub Contribution Streak" />
+
+<br/><br/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=VascoED&bg_color=020617&color=4ADE80&line=16a34a&point=4ADE80&area=true&hide_border=true" alt="GitHub Contribution Activity Graph" />
 
 </div>
 
@@ -230,16 +296,18 @@ Things I want to explore, understand and improve over time.
 
 <div align="center">
 
-```bash
-root@pytao:~$ echo "Research. Learn. Build. Repeat."
+### Research. Learn. Build. Repeat.
 
-Research. Learn. Build. Repeat.
+```bash
+root@pytao:~$ echo "Ideas become projects through experimentation."
+
+Ideas become projects through experimentation.
 ```
 
-<sub>Student | Technology | Programming | Cybersecurity | Personal Projects</sub>
+<sub>Student | Software Development | Technology | Cybersecurity</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064e3b,100:16a34a&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,45:064e3b,100:16a34a&height=110&section=footer" />
 
 </div>
